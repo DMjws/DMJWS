@@ -1,0 +1,3 @@
+import type {Metadata} from "next";
+export const metadata:Metadata={title:"Kebijakan Privasi",robots:{index:false,follow:true}};
+export default function Privacy(){return <main><section className="page-hero"><div className="container"><h1>Kebijakan Privasi</h1><p>Halaman kebijakan privasi JWS Wedding.</p></div></section><section className="section"><div className="container article-content"><p>Konten kebijakan privasi resmi harus disusun dan disetujui oleh pengelola JWS Wedding sebelum website dipublikasikan. Jelaskan data yang dikumpulkan melalui formulir atau WhatsApp, tujuan pemrosesan, masa penyimpanan, pihak yang menerima data, serta cara menghubungi pengelola.</p></div></section></main>}
